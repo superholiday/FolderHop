@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="folderBackGrad" x1="20" y1="38" x2="220" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+
+    <linearGradient id="folderFrontGrad" x1="28" y1="82" x2="230" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="52%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#E07A00" />
+    </linearGradient>
+
+    <radialGradient id="flapSheen" cx="25%" cy="10%" r="75%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="arrowGrad" x1="68" y1="184" x2="184" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="40%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+
+    <filter id="folderDropShadow" x="-12%" y="-10%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#451A03" flood-opacity="0.24" />
+    </filter>
+
+    <filter id="flapShadow" x="-10%" y="-20%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="-3" stdDeviation="4" flood-color="#78350F" flood-opacity="0.30" />
+    </filter>
+
+    <filter id="arrowShadow" x="-18%" y="-18%" width="136%" height="144%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#92400E" flood-opacity="0.42" />
+    </filter>
+  </defs>
+
+  <!-- Back folder body & Fluent sloped tab -->
+  <g filter="url(#folderDropShadow)">
+    <path
+      d="M 20,58
+         Q 20,38 40,38
+         L 94,38
+         C 110,38 118,64 138,64
+         L 216,64
+         Q 236,64 236,84
+         L 236,194
+         Q 236,216 214,216
+         L 42,216
+         Q 20,216 20,194
+         Z"
+      fill="url(#folderBackGrad)"
+    />
+  </g>
+
+  <!-- Subtle paper / card peeking edge between back & front -->
+  <rect
+    x="34"
+    y="73"
+    width="188"
+    height="20"
+    rx="8"
+    fill="#FEF3C7"
+    fill-opacity="0.45"
+  />
+
+  <!-- Front folder flap -->
+  <g filter="url(#flapShadow)">
+    <path
+      d="M 20,100
+         Q 20,82 38,82
+         L 218,82
+         Q 236,82 236,100
+         L 236,194
+         Q 236,216 214,216
+         L 42,216
+         Q 20,216 20,194
+         Z"
+      fill="url(#folderFrontGrad)"
+    />
+    <path
+      d="M 20,100
+         Q 20,82 38,82
+         L 218,82
+         Q 236,82 236,100
+         L 236,194
+         Q 236,216 214,216
+         L 42,216
+         Q 20,216 20,194
+         Z"
+      fill="url(#flapSheen)"
+    />
+  </g>
+
+  <!-- Top rim specular highlight -->
+  <path
+    d="M 38,83.2 L 218,83.2"
+    stroke="#FFFFFF"
+    stroke-opacity="0.46"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+
+  <!-- Dynamic hopping arc arrow -->
+  <g filter="url(#arrowShadow)">
+    <path
+      d="M 68,180 Q 112,116 180,137"
+      fill="none"
+      stroke="url(#arrowGrad)"
+      stroke-width="20"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 157,102 L 182,138 L 141,155"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-width="20"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>

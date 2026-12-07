@@ -1,0 +1,27 @@
+# Rust & build outputs (keep Cargo.lock for binary reproducibility)
+/target/
+/dist/
+**/*.rs.bk
+*.pdb
+
+# Local runtime config & logs
+config.toml
+folderhop.log
+*.log
+
+# Archives & temporary files
+*.7z
+*.zip
+*.tar.gz
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.iml

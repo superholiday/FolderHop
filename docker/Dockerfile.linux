@@ -1,0 +1,57 @@
+# Build FolderHop for Linux X11 (glibc 2.28 baseline: compatible with Kylin V10 / UOS V20)
+# Usage via Docker Buildx:
+#   docker buildx build --platform linux/amd64 -f docker/Dockerfile.linux -o type=local,dest=dist/folderhop-linux-x86_64 .
+#   docker buildx build --platform linux/arm64 -f docker/Dockerfile.linux -o type=local,dest=dist/folderhop-linux-aarch64 .
+
+ARG BASE_IMAGE=docker.m.daocloud.io/library/debian:buster-slim
+FROM ${BASE_IMAGE} AS builder
+ARG TARGETARCH
+
+ARG DEBIAN_ARCHIVE_MIRROR=http://mirrors.aliyun.com/debian-archive
+ARG RUSTUP_INIT_URL=https://rsproxy.cn/rustup-init.sh
+ARG RUSTUP_DIST_SERVER=https://rsproxy.cn
+ARG RUSTUP_UPDATE_ROOT=https://rsproxy.cn/rustup
+ARG CARGO_INDEX_URL=sparse+https://rsproxy.cn/index/
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    RUSTUP_HOME=/usr/local/rustup \
+    CARGO_HOME=/usr/local/cargo \
+    PATH=/usr/local/cargo/bin:$PATH
+
+RUN printf 'deb %s/debian buster main\ndeb %s/debian-security buster/updates main\n' \
+        "${DEBIAN_ARCHIVE_MIRROR}" "${DEBIAN_ARCHIVE_MIRROR}" > /etc/apt/sources.list \
+    && printf 'Acquire::Check-Valid-Until "false";\nAcquire::Retries "5";\nAcquire::http::Timeout "30";\n' > /etc/apt/apt.conf.d/99archive \
+    && apt-get update \
+    && (apt-get install -y --no-install-recommends ca-certificates curl gcc libc6-dev pkg-config \
+        || apt-get install -y --fix-missing --no-install-recommends ca-certificates curl gcc libc6-dev pkg-config) \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN if [ -n "${RUSTUP_DIST_SERVER}" ]; then export RUSTUP_DIST_SERVER="${RUSTUP_DIST_SERVER}"; fi \
+    && if [ -n "${RUSTUP_UPDATE_ROOT}" ]; then export RUSTUP_UPDATE_ROOT="${RUSTUP_UPDATE_ROOT}"; fi \
+    && curl --proto '=https' --tlsv1.2 -sSf "${RUSTUP_INIT_URL}" \
+        | sh -s -- -y --default-toolchain stable --profile minimal \
+    && mkdir -p /usr/local/cargo \
+    && if [ -n "${CARGO_INDEX_URL}" ]; then \
+        printf '[source.crates-io]\nreplace-with = "mirror"\n\n[source.mirror]\nregistry = "%s"\n' \
+            "${CARGO_INDEX_URL}" > /usr/local/cargo/config.toml; \
+    fi
+
+WORKDIR /src
+COPY Cargo.toml Cargo.lock* build.rs ./
+COPY assets ./assets
+COPY locales ./locales
+COPY src ./src
+
+ARG FAST_BUILD=0
+RUN --mount=type=cache,id=folderhop-cargo-reg-${TARGETARCH},target=/usr/local/cargo/registry \
+    --mount=type=cache,id=folderhop-cargo-target-${TARGETARCH}-fast${FAST_BUILD},target=/src/target \
+    if [ "${FAST_BUILD}" = "1" ]; then \
+        CARGO_PROFILE_RELEASE_LTO=off CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16 cargo build --release; \
+    else \
+        cargo test --lib && cargo build --release; \
+    fi \
+    && mkdir -p /out \
+    && cp target/release/folderhop /out/folderhop
+
+FROM scratch AS artifact
+COPY --from=builder /out/folderhop /folderhop
