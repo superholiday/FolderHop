@@ -74,8 +74,8 @@
 
 | 平台 | 架构 / 会话 | 文件管理器与对话框支持 | 默认热键 | 备注 |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | 资源管理器（`CabinetWClass`）· `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 内嵌 `requireAdministrator`，兼容提权弹窗/终端 |
-| **Windows 7 SP1+** | `x86_64` | 资源管理器（`CabinetWClass`）· `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 专用纯 Win32 UI + 静态 CRT 构建，PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | 资源管理器（`CabinetWClass`） / Total Commander (`TTOTAL_CMD`)· `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 内嵌 `requireAdministrator`，兼容提权弹窗/终端 |
+| **Windows 7 SP1+** | `x86_64` | 资源管理器（`CabinetWClass`） / Total Commander (`TTOTAL_CMD`)· `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 专用纯 Win32 UI + 静态 CRT 构建，PE `Subsystem 6.1` |
 | **银河麒麟 Kylin V10** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt 对话框 | `Alt+G` | `glibc 2.28` 构建基线，支持 `inotify` + 标题混合定位 |
 | **统信 UOS V20** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | `glibc 2.28` 构建基线，实测验证 |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | 自动适配 GNOME 3.36–44 与 45+（ESM） |

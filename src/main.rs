@@ -97,7 +97,7 @@ mod win_main {
                                 ));
                             } else {
                                 log::warn(&format!(
-                                    "Hotkey matched {} hwnd=0x{:x} class='{}' title='{}', but no Explorer path resolved.",
+                                    "Hotkey matched {} hwnd=0x{:x} class='{}' title='{}', but no Explorer/Total Commander path resolved.",
                                     if is_terminal { "terminal" } else { "dialog" },
                                     target_hwnd,
                                     cls,
@@ -151,7 +151,7 @@ mod win_main {
                                 ));
                             } else {
                                 log::warn(&format!(
-                                    "Return-to-dialog failed: could not resolve path for explorer 0x{:x}",
+                                    "Return-to-dialog failed: could not resolve path for file manager 0x{:x}",
                                     exp_raw
                                 ));
                             }

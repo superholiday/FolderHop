@@ -74,8 +74,8 @@
 
 | المنصة | المعمارية / الجلسة | مدير الملفات ومربعات الحوار | الاختصار الافتراضي | ملاحظات |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | المستكشف (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | بيان `requireAdministrator` مدمج |
-| **Windows 7 SP1+** | `x86_64` | المستكشف (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | واجهة Win32 خالصة + CRT ثابت، PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | المستكشف (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | بيان `requireAdministrator` مدمج |
+| **Windows 7 SP1+** | `x86_64` | المستكشف (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | واجهة Win32 خالصة + CRT ثابت، PE `Subsystem 6.1` |
 | **Kylin V10** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt | `Alt+G` | أساس `glibc 2.28`، حل المسار عبر `inotify` والعنوان |
 | **UOS V20** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | أساس `glibc 2.28`، تم التحقق عملياً |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | يتكيف تلقائياً مع GNOME 3.36–44 و45+ (ESM) |

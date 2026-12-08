@@ -74,8 +74,8 @@
 
 | Platform | Architectuur / Sessie | Bestandsbeheer & Dialogen | Standaard sneltoets | Opmerkingen |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | Verkenner (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Ingebouwd `requireAdministrator`-manifest |
-| **Windows 7 SP1+** | `x86_64` | Verkenner (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Pure Win32-UI + statische CRT, PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | Verkenner (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Ingebouwd `requireAdministrator`-manifest |
+| **Windows 7 SP1+** | `x86_64` | Verkenner (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Pure Win32-UI + statische CRT, PE `Subsystem 6.1` |
 | **Kylin V10** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt | `Alt+G` | `glibc 2.28`-basis, `inotify` + titelresolutie |
 | **UOS V20** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | `glibc 2.28`-basis, live getest |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | Past zich aan GNOME 3.36–44 & 45+ (ESM) aan |

@@ -254,7 +254,7 @@ unsafe extern "system" fn win_event_proc(
         return;
     }
 
-    if cls == "CabinetWClass" {
+    if crate::explorer::is_supported_file_manager_class(&cls) {
         let Ok(cfg_guard) = state.config.try_read() else {
             return;
         };
@@ -268,8 +268,9 @@ unsafe extern "system" fn win_event_proc(
             || is_bypass_modifier_down(bypass)
         {
             log::debug(&format!(
-                "Explorer focus 0x{:x} cleared pending_explorer (paused={}, switching={}, click_to_switch={}).",
+                "File manager focus 0x{:x} ('{}') cleared pending_explorer (paused={}, switching={}, click_to_switch={}).",
                 root.0 as isize,
+                cls,
                 state.paused.load(Ordering::Acquire),
                 state.is_switching.load(Ordering::Acquire),
                 click_to_switch
@@ -277,8 +278,9 @@ unsafe extern "system" fn win_event_proc(
             state.pending_explorer.store(0, Ordering::Release);
         } else {
             log::debug(&format!(
-                "Explorer focus recorded pending_explorer=0x{:x}.",
-                root.0 as isize
+                "File manager focus recorded pending_explorer=0x{:x} ('{}').",
+                root.0 as isize,
+                cls
             ));
             state
                 .pending_explorer

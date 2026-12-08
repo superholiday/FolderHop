@@ -74,8 +74,8 @@
 
 | Piattaforma | Architettura / Sessione | Gestore file & Finestre | Scorciatoia predefinita | Note |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | Esplora file (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Manifesto `requireAdministrator` incorporato |
-| **Windows 7 SP1+** | `x86_64` | Esplora file (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | UI Win32 pura + CRT statico, PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | Esplora file (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Manifesto `requireAdministrator` incorporato |
+| **Windows 7 SP1+** | `x86_64` | Esplora file (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | UI Win32 pura + CRT statico, PE `Subsystem 6.1` |
 | **Kylin V10** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt | `Alt+G` | Base `glibc 2.28`, risoluzione `inotify` + titolo |
 | **UOS V20** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | Base `glibc 2.28`, verificato dal vivo |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | Adattamento automatico GNOME 3.36–44 e 45+ (ESM) |

@@ -74,8 +74,8 @@
 
 | Platform | Mimari / Oturum | Dosya Yöneticisi ve İletişim Kutuları | Varsayılan Kısayol | Notlar |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | Gezgin (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Gömülü `requireAdministrator` bildirimi |
-| **Windows 7 SP1+** | `x86_64` | Gezgin (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Saf Win32 UI + statik CRT, PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | Gezgin (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Gömülü `requireAdministrator` bildirimi |
+| **Windows 7 SP1+** | `x86_64` | Gezgin (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Saf Win32 UI + statik CRT, PE `Subsystem 6.1` |
 | **Kylin V10** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt | `Alt+G` | `glibc 2.28` tabanı, `inotify` + başlık çözümleme |
 | **UOS V20** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | `glibc 2.28` tabanı, canlı doğrulandı |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | GNOME 3.36–44 ve 45+ (ESM) uyumlu |

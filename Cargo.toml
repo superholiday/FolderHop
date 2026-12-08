@@ -1,6 +1,6 @@
 [package]
 name = "folderhop"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "FolderHop — 轻量级文件对话框与终端路径快速跳转工具"
 

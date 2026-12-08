@@ -74,8 +74,8 @@
 
 | Platform | Arch / Session | File Manager & Dialog Support | Default Hotkey | Notes |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | Explorer (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Embedded `requireAdministrator` manifest for elevated dialogs/terminals |
-| **Windows 7 SP1+** | `x86_64` | Explorer (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Dedicated pure Win32 UI + static CRT build, PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | Explorer (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Embedded `requireAdministrator` manifest for elevated dialogs/terminals |
+| **Windows 7 SP1+** | `x86_64` | Explorer (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Dedicated pure Win32 UI + static CRT build, PE `Subsystem 6.1` |
 | **Kylin V10 (银河麒麟)** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt dialogs | `Alt+G` | `glibc 2.28` baseline, `inotify` + title hybrid path resolution |
 | **UOS V20 (统信)** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | `glibc 2.28` baseline, live-verified |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | Auto-adapts to GNOME 3.36–44 & 45+ (ESM) |

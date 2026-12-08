@@ -74,8 +74,8 @@
 
 | 플랫폼 | 아키텍처 / 세션 | 파일 관리자 및 대화 상자 지원 | 기본 단축키 | 비고 |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | 탐색기(`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | `requireAdministrator` 매니페스트 내장 |
-| **Windows 7 SP1+** | `x86_64` | 탐색기(`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 순수 Win32 UI + 정적 CRT 빌드, PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | 탐색기(`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | `requireAdministrator` 매니페스트 내장 |
+| **Windows 7 SP1+** | `x86_64` | 탐색기(`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 순수 Win32 UI + 정적 CRT 빌드, PE `Subsystem 6.1` |
 | **Kylin V10 (기린)** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt 대화 상자 | `Alt+G` | `glibc 2.28` 기준, `inotify` + 제목 하이브리드 해석 |
 | **UOS V20 (통신)** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | `glibc 2.28` 기준, 실기 검증 완료 |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | GNOME 3.36–44 및 45+ (ESM) 자동 대응 |

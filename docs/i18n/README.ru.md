@@ -74,8 +74,8 @@
 
 | Платформа | Архитектура / Сеанс | Файловый менеджер и диалоги | Горячая клавиша | Примечания |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | Проводник (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Встроенный манифест `requireAdministrator` |
-| **Windows 7 SP1+** | `x86_64` | Проводник (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Чистый Win32 UI + статический CRT, PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | Проводник (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Встроенный манифест `requireAdministrator` |
+| **Windows 7 SP1+** | `x86_64` | Проводник (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Чистый Win32 UI + статический CRT, PE `Subsystem 6.1` |
 | **Kylin V10** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt | `Alt+G` | База `glibc 2.28`, гибридный поиск `inotify` + заголовок |
 | **UOS V20** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | База `glibc 2.28`, проверено на реальной системе |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | Автоадаптация к GNOME 3.36–44 и 45+ (ESM) |

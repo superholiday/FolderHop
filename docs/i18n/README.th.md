@@ -74,8 +74,8 @@
 
 | แพลตฟอร์ม | สถาปัตยกรรม / เซสชัน | ตัวจัดการไฟล์และหน้าต่างเลือกไฟล์ | คีย์ลัดเริ่มต้น | หมายเหตุ |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | Explorer (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | มี manifest `requireAdministrator` |
-| **Windows 7 SP1+** | `x86_64` | Explorer (`CabinetWClass`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Win32 UI แท้ + static CRT, PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | Explorer (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | มี manifest `requireAdministrator` |
+| **Windows 7 SP1+** | `x86_64` | Explorer (`CabinetWClass`) / Total Commander (`TTOTAL_CMD`) · `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | Win32 UI แท้ + static CRT, PE `Subsystem 6.1` |
 | **Kylin V10** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt | `Alt+G` | ฐาน `glibc 2.28`, ระบุพาธด้วย `inotify` + ชื่อหน้าต่าง |
 | **UOS V20** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | ฐาน `glibc 2.28`, ทดสอบจริงแล้ว |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | รองรับ GNOME 3.36–44 และ 45+ (ESM) |

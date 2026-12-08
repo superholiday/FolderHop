@@ -74,8 +74,8 @@
 
 | 平台 | 架構 / 工作階段 | 檔案管理員與對話框支援 | 預設熱鍵 | 備註 |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11** | `x86_64` | 檔案總管（`CabinetWClass`）· `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 內嵌 `requireAdministrator`，相容提權視窗/終端機 |
-| **Windows 7 SP1+** | `x86_64` | 檔案總管（`CabinetWClass`）· `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 專用純 Win32 UI + 靜態 CRT 建置，PE `Subsystem 6.1` |
+| **Windows 10 / 11** | `x86_64` | 檔案總管（`CabinetWClass`） / Total Commander (`TTOTAL_CMD`)· `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 內嵌 `requireAdministrator`，相容提權視窗/終端機 |
+| **Windows 7 SP1+** | `x86_64` | 檔案總管（`CabinetWClass`） / Total Commander (`TTOTAL_CMD`)· `IFileDialog` / `SHBrowseForFolder` | `Ctrl+G` | 專用純 Win32 UI + 靜態 CRT 建置，PE `Subsystem 6.1` |
 | **銀河麒麟 Kylin V10** | `x86_64` / `aarch64` (X11) | UKUI `peony` · `mate-terminal` / GTK / Qt 對話框 | `Alt+G` | `glibc 2.28` 建置基線，支援 `inotify` + 標題混合定位 |
 | **統信 UOS V20** | `x86_64` / `aarch64` (X11) | DDE `dde-file-manager` · `dde-file-dialog` / `dde-select-dialog-x11` | `Alt+G` | `glibc 2.28` 建置基線，實機驗證 |
 | **Ubuntu 20.04 / 22.04 / 24.04+** | `x86_64` (GNOME Wayland / X11) | Nautilus · `xdg-desktop-portal-gtk` · Firefox / Chrome | `Alt+G` | 自動適配 GNOME 3.36–44 與 45+（ESM） |

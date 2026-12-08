@@ -271,7 +271,10 @@ fn show_context_menu(hwnd: HWND, ctx: &TrayContext) {
     let autostart_on = autostart::is_autostart_enabled();
 
     unsafe {
-        let header = to_wide(&format!("FolderHop v0.1.0 ({hotkey_label})"));
+        let header = to_wide(&format!(
+            "FolderHop v{} ({hotkey_label})",
+            env!("CARGO_PKG_VERSION")
+        ));
         let _ = AppendMenuW(menu, MF_STRING | MF_GRAYED, IDM_TITLE, PCWSTR(header.as_ptr()));
         let _ = AppendMenuW(menu, MF_SEPARATOR, 0, PCWSTR::null());
 
