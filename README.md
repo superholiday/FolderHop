@@ -39,6 +39,33 @@
 
 **FolderHop（文件夹快跳）** 是一款专注于「**文件对话框**」与「**终端窗口**」路径跳转的小巧原生工具：你在文件管理器中打开了哪个目录，在保存/打开弹窗或终端里就能**一键直达**，或者切回对话框时**自动同步**过去。
 
+## 效果演示
+
+<p align="center">
+  <img src="https://github.com/superholiday/FolderHop-promo/releases/latest/download/readme-hotkey-jump-zh.gif" width="820" alt="Ctrl+G 一键跳转并保留原文件名与焦点" />
+  <br />
+  <sub><strong>快捷键一键直达（<code>Ctrl+G</code> / <code>Alt+G</code>）</strong>：瞬间跳转到最近访问的文件管理器目录，完整保留已输入文件名与焦点</sub>
+</p>
+
+<p align="center">
+  <img src="https://github.com/superholiday/FolderHop-promo/releases/latest/download/readme-auto-sync-zh.gif" width="820" alt="切回对话框自动同步路径" />
+  <br />
+  <sub><strong>切回对话框自动同步（<code>click_to_switch</code>）</strong>：在文件管理器浏览目录后切回对话框自动同步（按住 <code>Shift</code> 可临时豁免）</sub>
+</p>
+
+<details>
+<summary>完整宣传片下载与高清媒体（1080p60 MP4 含音效 &amp; WebM）</summary>
+
+| 专题 | 1080p60 MP4（含背景配乐与交互音效） | 说明 |
+| :--- | :--- | :--- |
+| **主宣传片《一秒直达》** | [folderhop-01-hero-zh.mp4](https://github.com/superholiday/FolderHop-promo/releases/latest/download/folderhop-01-hero-zh.mp4) | 痛点对比、`Ctrl+G` 保留文件名直达、切回自动同步与终端快跳全景演示 |
+| **开发者终端专场** | [folderhop-02-terminal-zh.mp4](https://github.com/superholiday/FolderHop-promo/releases/latest/download/folderhop-02-terminal-zh.mp4) | PowerShell / CMD / Git Bash / WSL / Linux Terminal 多 Shell 自动适配与零剪贴板污染 |
+| **跨平台与 Rust 架构篇** | [folderhop-03-crossplatform-zh.mp4](https://github.com/superholiday/FolderHop-promo/releases/latest/download/folderhop-03-crossplatform-zh.mp4) | Win7 1.9 MB 纯 Win32 版、Win10/11、银河麒麟 / 统信 UOS / Ubuntu GNOME Wayland、20 国语言实时切换 |
+
+> 所有版本（中/英双语 MP4、GIF、WebM）由 [FolderHop-promo](https://github.com/superholiday/FolderHop-promo/releases/latest) 自动化流水线统一构建与托管。
+
+</details>
+
 ## 核心功能
 
 ### 1. 快捷键极速跳转（Windows 默认 `Ctrl+G` · Linux 默认 `Alt+G`）

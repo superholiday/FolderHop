@@ -25,3 +25,6 @@ Desktop.ini
 .vscode/
 .idea/
 *.iml
+
+# Local promotional video studio & rendered outputs
+/promo/

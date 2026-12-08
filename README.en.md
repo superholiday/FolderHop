@@ -39,6 +39,33 @@
 
 **FolderHop** is a lightweight native utility focused on instant path jumping inside **file dialogs** and **terminal windows**. Whatever directory you have open in your file manager, you can **jump straight to it** inside Open/Save/Folder-Picker dialogs or terminals with a single hotkey—or **automatically sync** to it when returning to a dialog.
 
+## Demo
+
+<p align="center">
+  <img src="https://github.com/superholiday/FolderHop-promo/releases/latest/download/readme-hotkey-jump-en.gif" width="820" alt="Ctrl+G Instant Jump while preserving filename and focus" />
+  <br />
+  <sub><strong>Instant Hotkey Jump (<code>Ctrl+G</code> / <code>Alt+G</code>)</strong>: Jumps straight to your active file manager directory while keeping your typed filename &amp; cursor focus intact</sub>
+</p>
+
+<p align="center">
+  <img src="https://github.com/superholiday/FolderHop-promo/releases/latest/download/readme-auto-sync-en.gif" width="820" alt="Return-to-dialog auto-sync" />
+  <br />
+  <sub><strong>Return-to-Dialog Auto-Sync (<code>click_to_switch</code>)</strong>: Browse in your file manager and switch back to sync automatically (hold <code>Shift</code> to bypass)</sub>
+</p>
+
+<details>
+<summary>Full 1080p60 Promo Videos (with Audio) &amp; WebM Assets</summary>
+
+| Video | 1080p60 MP4 (with BGM &amp; SFX) | Highlights |
+| :--- | :--- | :--- |
+| **Hero Promo** | [folderhop-01-hero-en.mp4](https://github.com/superholiday/FolderHop-promo/releases/latest/download/folderhop-01-hero-en.mp4) | Deep-folder pain point, `Ctrl+G` jump preserving filename, return auto-sync &amp; terminal jump |
+| **Terminal Workflow** | [folderhop-02-terminal-en.mp4](https://github.com/superholiday/FolderHop-promo/releases/latest/download/folderhop-02-terminal-en.mp4) | Shell-aware `cd` across PowerShell, CMD, Git Bash, WSL &amp; Linux terminals without touching your clipboard |
+| **Cross-Platform &amp; Rust Architecture** | [folderhop-03-crossplatform-en.mp4](https://github.com/superholiday/FolderHop-promo/releases/latest/download/folderhop-03-crossplatform-en.mp4) | Dedicated ~1.9 MB Win7 Win32 build, Win10/11, Kylin / UOS / Ubuntu GNOME Wayland &amp; 20-language live UI |
+
+> All bilingual MP4, GIF, and WebM assets are built and hosted via [FolderHop-promo Releases](https://github.com/superholiday/FolderHop-promo/releases/latest).
+
+</details>
+
 ## Core Features
 
 ### 1. Instant Hotkey Jump (Windows default `Ctrl+G` · Linux default `Alt+G`)
