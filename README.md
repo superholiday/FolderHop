@@ -10,6 +10,7 @@
     <img src="https://img.shields.io/badge/Windows-7%20SP1%20%7C%2010%20%7C%2011-0078D6?logo=windows" alt="Windows 7 SP1 | 10 | 11" />
     <img src="https://img.shields.io/badge/Linux-X11%20%7C%20GNOME%20Wayland-FCC624?logo=linux&logoColor=black" alt="Linux X11 & GNOME Wayland" />
     <img src="https://img.shields.io/badge/i18n-20%20Languages-2EA44F" alt="20 Languages" />
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue" alt="License: GPL-3.0" /></a>
   </p>
   <p>
     <strong>简体中文</strong> ·
@@ -231,3 +232,9 @@ cargo test --no-default-features --features win32-ui
 
 - **Linux GTK3「选择文件夹（`SELECT_FOLDER`）」对话框行为**：根据 GTK3 原生实现，在这类选目录弹窗中通过 `Ctrl+L` 地址栏按回车会直接确认选中该目录并关闭对话框。FolderHop 默认配置为自动回车一步选定（`folder_picker_auto_enter = true`）；若希望先核对或继续补全子路径再手动回车，可在设置界面取消勾选「**选择文件夹对话框自动回车确认**」。
 - **非 GNOME Wayland 桌面环境**：目前 Wayland 原生桥接支持 GNOME Shell（Ubuntu 等）；其他 Wayland 合成器会自动回退运行于 XWayland / X11 模式。
+
+---
+
+## 开源协议
+
+本项目基于 [GNU General Public License v3.0 (GPL-3.0)](LICENSE) 开源协议发布。

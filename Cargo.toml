@@ -3,6 +3,7 @@ name = "folderhop"
 version = "0.1.1"
 edition = "2021"
 description = "FolderHop — 轻量级文件对话框与终端路径快速跳转工具"
+license = "GPL-3.0-only"
 
 [lib]
 name = "folderhop"

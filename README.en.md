@@ -10,6 +10,7 @@
     <img src="https://img.shields.io/badge/Windows-7%20SP1%20%7C%2010%20%7C%2011-0078D6?logo=windows" alt="Windows 7 SP1 | 10 | 11" />
     <img src="https://img.shields.io/badge/Linux-X11%20%7C%20GNOME%20Wayland-FCC624?logo=linux&logoColor=black" alt="Linux X11 & GNOME Wayland" />
     <img src="https://img.shields.io/badge/i18n-20%20Languages-2EA44F" alt="20 Languages" />
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue" alt="License: GPL-3.0" /></a>
   </p>
   <p>
     <a href="README.md">简体中文</a> ·
@@ -231,3 +232,9 @@ Output binaries: `dist\folderhop-linux-x86_64\folderhop` and `dist\folderhop-lin
 
 - **Linux GTK3 `SELECT_FOLDER` dialogs**: By GTK3's own design, pressing `Enter` in the `Ctrl+L` location bar of a folder-picker dialog immediately confirms and closes the dialog. FolderHop defaults to `folder_picker_auto_enter = true` (one-step auto-confirm); if you prefer reviewing or completing a subpath before confirming manually, uncheck **Auto-confirm folder picker dialogs (Enter)** in Settings.
 - **Non-GNOME Wayland compositors**: Native Wayland bridging currently targets GNOME Shell (e.g. Ubuntu). Other Wayland compositors automatically fall back to XWayland/X11 mode.
+
+---
+
+## License
+
+This project is licensed under the [GNU General Public License v3.0 (GPL-3.0)](LICENSE).
